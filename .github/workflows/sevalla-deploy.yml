@@ -68,7 +68,7 @@ jobs:
 
       - name: Upload Dashboard Artifact
         if: always()
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v5
         with:
           name: sevalla-dashboard
           path: reports/sevalla-dashboard.html
